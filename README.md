@@ -61,9 +61,9 @@ python procesador_local.py
 The following illustrates the expected output format:
 
 ```text
---- RESULTADO PROCESADO EN LOCAL ---
-Resumen: Problema de pago
-Categoría: Soporte Técnico
+--- RESULTADO PROCESADO EN LOCAL (COSTO: $0.00) ---
+Resumen: El cliente no puede pagar la suscripción por un error 500 de la pasarela
+Categoría: Pagos
 Urgencia: Alta
 Escalado Humano: True
 
